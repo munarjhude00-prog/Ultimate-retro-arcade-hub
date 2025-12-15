@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ultimate Retro Arcade Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="startMenu">
+        <h1>🎮 Ultimate Retro Arcade Hub</h1>
+        <button onclick="startHub()">Start Game Hub</button>
+    </div>
+    <div id="hub" style="display:none;">
+        <header>
+            <nav>
+                <button onclick="showGame('snake')">Snake</button>
+                <button onclick="showGame('clicker')">Clicker</button>
+                <button onclick="showGame('whack')">Whack-a-Mole</button>
+                <button onclick="showLeaderboard()">Leaderboard</button>
+            </nav>
+            <div id="musicControls">
+                <button onclick="toggleMusic()">Play/Pause Music</button>
+                <button onclick="muteMusic()">Mute/Unmute</button>
+            </div>
+        </header>
+        <main>
+            <div id="game-container">
+                <p>Choose a game to play!</p>
+            </div>
+        </main>
+    </div>
+    <audio id="bgm" src="sounds/bgm.mp3" loop></audio>
+    <script src="games.js"></script>
+</body>
+</html>
